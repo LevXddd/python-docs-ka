@@ -1,0 +1,288 @@
+# Georgian translation of the Python documentation: Dealing with Bugs.
+# Copyright (C) 2001 Python Software Foundation
+# This file is distributed under the same license as the Python package.
+# Lev <le1vddd@gmail.com>, 2027.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Python 3.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 17:16+0400\n"
+"PO-Revision-Date: 2027-01-01 17:20+0400\n"
+"Last-Translator: Lev <le1vddd@gmail.com>\n"
+"Language: ka\n"
+"Language-Team: Georgian\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../bugs.rst:5
+msgid "Dealing with Bugs"
+msgstr "ხარვეზებთან გამკლავება"
+
+#: ../../bugs.rst:7
+msgid ""
+"Python is a mature programming language which has established a "
+"reputation for stability.  In order to maintain this reputation, the "
+"developers would like to know of any deficiencies you find in Python."
+msgstr ""
+"Python ჩამოყალიბებული პროგრამირების ენაა, რომელმაც სტაბილურობით კარგი "
+"სახელი დაიმკვიდრა. ამ რეპუტაციის შესანარჩუნებლად დეველოპერებს სურთ, "
+"იცოდნენ Python-ში აღმოჩენილი ნებისმიერი ხარვეზის შესახებ."
+
+#: ../../bugs.rst:11
+msgid ""
+"It can be sometimes faster to fix bugs yourself and contribute patches to "
+"Python as it streamlines the process and involves fewer people. Learn how "
+"to :ref:`contribute <contributing-to-python>`."
+msgstr ""
+"ზოგჯერ უფრო სწრაფია ხარვეზების დამოუკიდებლად გამოსწორება და შესწორებების "
+"Python-ის პროექტში წარდგენა, რადგან ეს ამარტივებს პროცესს და ნაკლები "
+"ადამიანის მონაწილეობას მოითხოვს. გაეცანით :ref:`პროექტში წვლილის შეტანის "
+"წესებს <contributing-to-python>`."
+
+#: ../../bugs.rst:19
+msgid "Documentation bugs"
+msgstr "დოკუმენტაციის ხარვეზები"
+
+#: ../../bugs.rst:21
+msgid ""
+"If you find a bug in this documentation or would like to propose an "
+"improvement, please submit a bug report on the :ref:`issue tracker "
+"<using-the-tracker>`.  If you have a suggestion on how to fix it, include "
+"that as well."
+msgstr ""
+"თუ ამ დოკუმენტაციაში ხარვეზს აღმოაჩენთ ან მისი გაუმჯობესების შეთავაზება "
+"გსურთ, შესაბამისი შეტყობინება :ref:`საკითხების აღრიცხვის სისტემაში "
+"<using-the-tracker>` გაგზავნეთ. თუ ხარვეზის გამოსწორების გზაც იცით, ისიც "
+"მიუთითეთ."
+
+#: ../../bugs.rst:27
+msgid ""
+"If the bug or suggested improvement concerns the translation of this "
+"documentation, submit the report to the `translation’s repository "
+"<TRANSLATION_REPO_>`_ instead."
+msgstr ""
+"თუ ხარვეზი ან გაუმჯობესების შეთავაზება ამ დოკუმენტაციის თარგმანს ეხება, "
+"შეტყობინება `თარგმანის საცავში <TRANSLATION_REPO_>`_ გაგზავნეთ."
+
+#: ../../bugs.rst:31
+msgid ""
+"You can also open a discussion item on our `Documentation Discourse forum "
+"<https://discuss.python.org/c/documentation/26>`_."
+msgstr ""
+"ასევე შეგიძლიათ წამოიწყოთ განხილვა `დოკუმენტაციისთვის განკუთვნილ ჩვენს "
+"Discourse ფორუმზე <https://discuss.python.org/c/documentation/26>`_."
+
+#: ../../bugs.rst:34
+msgid ""
+"If you find a bug in the theme (HTML / CSS / JavaScript) of the "
+"documentation, please submit a bug report on the `python-doc-theme issue "
+"tracker <https://github.com/python/python-docs-theme>`_."
+msgstr ""
+"თუ დოკუმენტაციის გაფორმების თემაში (HTML / CSS / JavaScript) ხარვეზს "
+"აღმოაჩენთ, შესაბამისი შეტყობინება `python-doc-theme-ის საკითხების "
+"აღრიცხვის სისტემაში <https://github.com/python/python-docs-theme>`_ "
+"გაგზავნეთ."
+
+#: ../../bugs.rst:40
+msgid "`Documentation bugs`_"
+msgstr "`დოკუმენტაციის ხარვეზები <Documentation bugs_>`_"
+
+#: ../../bugs.rst:41
+msgid ""
+"A list of documentation bugs that have been submitted to the Python issue "
+"tracker."
+msgstr ""
+"Python-ის საკითხების აღრიცხვის სისტემაში შეტანილი დოკუმენტაციის "
+"ხარვეზების სია."
+
+#: ../../bugs.rst:43
+msgid "`Issue Tracking <https://devguide.python.org/tracker/>`_"
+msgstr "`საკითხების აღრიცხვა <https://devguide.python.org/tracker/>`_"
+
+#: ../../bugs.rst:44
+msgid ""
+"Overview of the process involved in reporting an improvement on the "
+"tracker."
+msgstr "გაუმჯობესების შეთავაზების წარდგენის პროცესის მიმოხილვა."
+
+#: ../../bugs.rst:46
+msgid ""
+"`Helping with Documentation "
+"<https://devguide.python.org/docquality/#helping-with-documentation>`_"
+msgstr ""
+"`დოკუმენტაციის გაუმჯობესებაში მონაწილეობა "
+"<https://devguide.python.org/docquality/#helping-with-documentation>`_"
+
+#: ../../bugs.rst:47
+msgid ""
+"Comprehensive guide for individuals that are interested in contributing "
+"to Python documentation."
+msgstr ""
+"ვრცელი სახელმძღვანელო მათთვის, ვისაც Python-ის დოკუმენტაციაში წვლილის "
+"შეტანა სურს."
+
+#: ../../bugs.rst:49
+msgid ""
+"`Documentation Translations "
+"<https://devguide.python.org/documentation/translations/translating/#translation-coordinators>`_"
+msgstr ""
+"`დოკუმენტაციის თარგმანები "
+"<https://devguide.python.org/documentation/translations/translating/#translation-coordinators>`_"
+
+#: ../../bugs.rst:50
+msgid ""
+"A list of GitHub pages for documentation translation and their "
+"coordination teams."
+msgstr ""
+"დოკუმენტაციის თარგმანების GitHub-ის გვერდებისა და მათი საკოორდინაციო "
+"გუნდების სია."
+
+#: ../../bugs.rst:56
+msgid "Using the Python issue tracker"
+msgstr "Python-ის საკითხების აღრიცხვის სისტემის გამოყენება"
+
+#: ../../bugs.rst:58
+msgid ""
+"Issue reports for Python itself should be submitted via the GitHub issues "
+"tracker (https://github.com/python/cpython/issues). The GitHub issues "
+"tracker offers a web form which allows pertinent information to be "
+"entered and submitted to the developers."
+msgstr ""
+"უშუალოდ Python-თან დაკავშირებული ხარვეზების შესახებ შეტყობინებები "
+"GitHub-ის საკითხების აღრიცხვის სისტემაში "
+"(https://github.com/python/cpython/issues) უნდა გაიგზავნოს. ამ სისტემაში "
+"მოცემულია ვებფორმა, რომელიც შესაბამისი ინფორმაციის შეყვანისა და "
+"დეველოპერებისთვის გაგზავნის საშუალებას იძლევა."
+
+#: ../../bugs.rst:63
+msgid ""
+"The first step in filing a report is to determine whether the problem has "
+"already been reported.  The advantage in doing so, aside from saving the "
+"developers' time, is that you learn what has been done to fix it; it may "
+"be that the problem has already been fixed for the next release, or "
+"additional information is needed (in which case you are welcome to "
+"provide it if you can!). To do this, search the tracker using the search "
+"box at the top of the page."
+msgstr ""
+"შეტყობინების გაგზავნამდე პირველი ნაბიჯია იმის დადგენა, უკვე ცნობილია თუ "
+"არა ეს პრობლემა. ამით არა მხოლოდ დეველოპერების დროს დაზოგავთ, არამედ "
+"გაიგებთ, რა გაკეთდა მის გამოსასწორებლად. შესაძლოა, პრობლემა მომდევნო "
+"გამოშვებისთვის უკვე გამოსწორებულია ან დამატებით ინფორმაციას საჭიროებს. ამ "
+"უკანასკნელ შემთხვევაში შეგიძლიათ საჭირო ინფორმაცია თავად მიაწოდოთ, თუ "
+"ამის შესაძლებლობა გაქვთ. ძიებისთვის გამოიყენეთ გვერდის ზედა ნაწილში "
+"განთავსებული საძიებო ველი."
+
+#: ../../bugs.rst:70
+msgid ""
+"If the problem you're reporting is not already in the list, log in to "
+"GitHub. If you don't already have a GitHub account, create a new account "
+"using the \"Sign up\" link. It is not possible to submit a bug report "
+"anonymously."
+msgstr ""
+"თუ თქვენ მიერ აღმოჩენილი პრობლემა სიაში არ არის, შედით GitHub-ის "
+"ანგარიშზე. თუ ანგარიში ჯერ არ გაქვთ, შექმენით ახალი ანგარიშის "
+"რეგისტრაციის ბმულის („Sign up“) გამოყენებით. ხარვეზის შესახებ "
+"შეტყობინების ანონიმურად გაგზავნა შეუძლებელია."
+
+#: ../../bugs.rst:75
+msgid ""
+"Being now logged in, you can submit an issue. Click on the \"New issue\" "
+"button in the top bar to report a new issue."
+msgstr ""
+"ანგარიშზე შესვლის შემდეგ შეგიძლიათ ახალი საკითხის წარდგენა. ამისთვის ზედა "
+"ზოლში დააჭირეთ ღილაკს „New issue“."
+
+#: ../../bugs.rst:78
+msgid "The submission form has two fields, \"Title\" and \"Comment\"."
+msgstr ""
+"შეტყობინების წარდგენის ფორმას ორი ველი აქვს: სათაური („Title“) და "
+"კომენტარი („Comment“)."
+
+#: ../../bugs.rst:80
+msgid ""
+"For the \"Title\" field, enter a *very* short description of the problem; "
+"fewer than ten words is good."
+msgstr ""
+"სათაურის ველში შეიყვანეთ პრობლემის *ძალიან* მოკლე აღწერა. სასურველია, იგი "
+"ათზე ნაკლებ სიტყვას შეიცავდეს."
+
+#: ../../bugs.rst:83
+msgid ""
+"In the \"Comment\" field, describe the problem in detail, including what "
+"you expected to happen and what did happen.  Be sure to include whether "
+"any extension modules were involved, and what hardware and software "
+"platform you were using (including version information as appropriate)."
+msgstr ""
+"კომენტარის ველში დაწვრილებით აღწერეთ პრობლემა, მოსალოდნელი შედეგი და "
+"რეალურად მიღებული შედეგი. აუცილებლად მიუთითეთ, იყენებდით თუ არა "
+"გაფართოების მოდულებს, რა აპარატურულ და პროგრამულ გარემოში მუშაობდით და, "
+"საჭიროების შემთხვევაში, შესაბამისი ვერსიებიც."
+
+#: ../../bugs.rst:88
+msgid ""
+"Each issue report will be reviewed by a developer who will determine what "
+"needs to be done to correct the problem. You will receive an update each "
+"time an action is taken on the issue."
+msgstr ""
+"თითოეულ შეტყობინებას განიხილავს დეველოპერი, რომელიც განსაზღვრავს, რა უნდა "
+"გაკეთდეს პრობლემის გამოსასწორებლად. საკითხთან დაკავშირებული ყოველი "
+"მოქმედების შესახებ შეტყობინებას მიიღებთ."
+
+#: ../../bugs.rst:95
+msgid ""
+"`How to Report Bugs Effectively "
+"<https://www.chiark.greenend.org.uk/~sgtatham/bugs.html>`_"
+msgstr ""
+"`როგორ შევატყობინოთ ხარვეზების შესახებ ეფექტიანად "
+"<https://www.chiark.greenend.org.uk/~sgtatham/bugs.html>`_"
+
+#: ../../bugs.rst:96
+msgid ""
+"Article which goes into some detail about how to create a useful bug "
+"report. This describes what kind of information is useful and why it is "
+"useful."
+msgstr ""
+"სტატია, რომელშიც დაწვრილებითაა განხილული ხარვეზის შესახებ სასარგებლო "
+"შეტყობინების შედგენის წესი. მასში აღწერილია, რა სახის ინფორმაციაა "
+"სასარგებლო და რატომ."
+
+#: ../../bugs.rst:99
+msgid ""
+"`Bug Writing Guidelines "
+"<https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html>`_"
+msgstr ""
+"`ხარვეზების შესახებ შეტყობინებების შედგენის წესები "
+"<https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html>`_"
+
+#: ../../bugs.rst:100
+msgid ""
+"Information about writing a good bug report.  Some of this is specific to "
+"the Mozilla project, but describes general good practices."
+msgstr ""
+"ინფორმაცია ხარვეზის შესახებ სათანადო შეტყობინების შედგენის თაობაზე. "
+"ზოგიერთი მითითება მხოლოდ Mozilla-ს პროექტს ეხება, თუმცა ზოგადად მიღებულ "
+"კარგ წესებსაც აღწერს."
+
+#: ../../bugs.rst:106
+msgid "Getting started contributing to Python yourself"
+msgstr "როგორ შევიტანოთ წვლილი Python-ის განვითარებაში"
+
+#: ../../bugs.rst:108
+msgid ""
+"Beyond just reporting bugs that you find, you are also welcome to submit "
+"patches to fix them.  You can find more information on how to get started "
+"patching Python in the `Python Developer's Guide`_.  If you have "
+"questions, the `core-mentorship mailing list`_ is a friendly place to get "
+"answers to any and all questions pertaining to the process of fixing "
+"issues in Python."
+msgstr ""
+"აღმოჩენილი ხარვეზების შესახებ შეტყობინებების გაგზავნის გარდა, შეგიძლიათ "
+"მათი გამოსასწორებელი ცვლილებებიც წარადგინოთ. დამატებით ინფორმაციას იმის "
+"შესახებ, თუ როგორ დაიწყოთ Python-ში ხარვეზების გამოსწორება, `Python-ის "
+"დეველოპერის სახელმძღვანელოში <Python Developer's Guide_>`_ იპოვით. თუ "
+"შეკითხვები გაგიჩნდებათ, `core-mentorship-ის საფოსტო სიაში "
+"<core-mentorship mailing list_>`_ შეძლებთ Python-ის ხარვეზების "
+"გამოსწორებასთან დაკავშირებულ ნებისმიერ შეკითხვაზე პასუხის მიღებას."
