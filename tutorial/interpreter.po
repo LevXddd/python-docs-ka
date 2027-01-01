@@ -1,0 +1,337 @@
+# Georgian translation of the Python tutorial: Using the Python Interpreter.
+# Copyright (C) 2001 Python Software Foundation
+# This file is distributed under the same license as the Python package.
+# Lev <le1vddd@gmail.com>, 2027.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Python 3.15\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-01 17:16+0400\n"
+"PO-Revision-Date: 2027-01-01 17:20+0400\n"
+"Last-Translator: Lev <le1vddd@gmail.com>\n"
+"Language: ka\n"
+"Language-Team: Georgian\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../tutorial/interpreter.rst:5
+msgid "Using the Python Interpreter"
+msgstr "Python-ის ინტერპრეტატორის გამოყენება"
+
+#: ../../tutorial/interpreter.rst:11
+msgid "Invoking the Interpreter"
+msgstr "ინტერპრეტატორის გაშვება"
+
+#: ../../tutorial/interpreter.rst:13
+msgid ""
+"The Python interpreter is usually installed as "
+"|usr_local_bin_python_x_dot_y_literal| on those machines where it is "
+"available; putting :file:`/usr/local/bin` in your Unix shell's search "
+"path makes it possible to start it by typing the command:"
+msgstr ""
+"Python-ის ინტერპრეტატორი, ჩვეულებრივ, ხელმისაწვდომია მისამართზე "
+"|usr_local_bin_python_x_dot_y_literal|. თუ :file:`/usr/local/bin` "
+"საქაღალდეს Unix-ის ბრძანებათა გარემოს საძიებო მისამართებს დაუმატებთ, "
+"ინტერპრეტატორის გაშვებას შემდეგი ბრძანებით შეძლებთ:"
+
+#: ../../tutorial/interpreter.rst:17
+msgid "python3.15"
+msgstr "python3.15"
+
+#: ../../tutorial/interpreter.rst:21
+msgid ""
+"to the shell. [#]_ Since the choice of the directory where the "
+"interpreter lives is an installation option, other places are possible; "
+"check with your local Python guru or system administrator.  (E.g., "
+":file:`/usr/local/python` is a popular alternative location.)"
+msgstr ""
+"ბრძანებათა გარემოში. [#]_ ვინაიდან ინტერპრეტატორის განთავსების საქაღალდე "
+"დაყენებისას შეირჩევა, იგი შესაძლოა სხვა მისამართზეც მდებარეობდეს. ამის "
+"გასარკვევად მიმართეთ Python-ის გამოცდილ მომხმარებელს ან სისტემის "
+"ადმინისტრატორს. (მაგალითად, :file:`/usr/local/python` გავრცელებული "
+"ალტერნატიული მისამართია.)"
+
+#: ../../tutorial/interpreter.rst:26
+msgid ""
+"On Windows machines where you have installed Python from the "
+":ref:`Microsoft Store <windows-store>`, the |python_x_dot_y_literal| "
+"command will be available. If you have the :ref:`py.exe launcher "
+"<launcher>` installed, you can use the :file:`py` command. See "
+":ref:`setting-envvars` for other ways to launch Python."
+msgstr ""
+"Windows-ის კომპიუტერებზე, რომლებზეც Python :ref:`Microsoft Store-იდან "
+"<windows-store>` დააყენეთ, |python_x_dot_y_literal| ბრძანება "
+"ხელმისაწვდომი იქნება. თუ დაყენებული გაქვთ :ref:`py.exe გამშვები პროგრამა "
+"<launcher>`, შეგიძლიათ :file:`py` ბრძანებაც გამოიყენოთ. Python-ის "
+"გაშვების სხვა გზებისთვის გაეცანით :ref:`გარემოს ცვლადების განსაზღვრის "
+"შესახებ განყოფილებას <setting-envvars>`."
+
+#: ../../tutorial/interpreter.rst:31
+msgid ""
+"Typing an end-of-file character (:kbd:`Control-D` on Unix, "
+":kbd:`Control-Z` on Windows) at the primary prompt causes the interpreter "
+"to exit with a zero exit status.  If that doesn't work, you can exit the "
+"interpreter by typing the following command: ``quit()``."
+msgstr ""
+"შეყვანის ძირითად ნიშნულთან ფაილის დასასრულის სიმბოლოს შეყვანა "
+"(:kbd:`Control-D` Unix-ზე, :kbd:`Control-Z` Windows-ზე) ინტერპრეტატორის "
+"მუშაობას დასრულების ნულოვანი კოდით წყვეტს. თუ ეს არ იმუშავებს, "
+"ინტერპრეტატორიდან გამოსასვლელად შეგიძლიათ შეიყვანოთ შემდეგი ბრძანება: "
+"``quit()``."
+
+#: ../../tutorial/interpreter.rst:36
+msgid ""
+"The interpreter's line-editing features include interactive editing, "
+"history substitution and code completion on most systems. Perhaps the "
+"quickest check to see whether command line editing is supported is typing "
+"a word in on the Python prompt, then pressing Left arrow (or "
+":kbd:`Control-b`). If the cursor moves, you have command line editing; "
+"see Appendix :ref:`tut-interacting` for an introduction to the keys. If "
+"nothing appears to happen, or if a sequence like ``^[[D`` or ``^B`` "
+"appears, command line editing isn't available; you'll only be able to use "
+"backspace to remove characters from the current line."
+msgstr ""
+"ინტერპრეტატორის სტრიქონის რედაქტირების შესაძლებლობები უმეტეს სისტემაზე "
+"მოიცავს ინტერაქტიულ რედაქტირებას, ისტორიიდან ტექსტის ჩანაცვლებასა და "
+"კოდის ავტომატურ შევსებას. იმის შესამოწმებლად, შესაძლებელია თუ არა "
+"ბრძანებათა სტრიქონის რედაქტირება, ყველაზე სწრაფი გზა Python-ის "
+"ინტერპრეტატორში სიტყვის შეყვანა და მარცხენა ისარზე (ან "
+":kbd:`Control-b`-ზე) დაჭერაა. თუ კურსორი გადაადგილდება, ბრძანებათა "
+"სტრიქონის რედაქტირება ხელმისაწვდომია. შესაბამისი ღილაკების გასაცნობად "
+"იხილეთ დანართი :ref:`tut-interacting`. თუ არაფერი ხდება ან ეკრანზე "
+"გამოჩნდება ``^[[D`` ან ``^B`` მსგავსი მიმდევრობა, ბრძანებათა სტრიქონის "
+"რედაქტირება ხელმისაწვდომი არ არის. ამ შემთხვევაში მიმდინარე სტრიქონიდან "
+"სიმბოლოების წაშლას მხოლოდ Backspace ღილაკით შეძლებთ."
+
+#: ../../tutorial/interpreter.rst:46
+msgid ""
+"The interpreter operates somewhat like the Unix shell: when called with "
+"standard input connected to a tty device, it reads and executes commands "
+"interactively; when called with a file name argument or with a file as "
+"standard input, it reads and executes a *script* from that file."
+msgstr ""
+"ინტერპრეტატორი გარკვეულწილად Unix-ის ბრძანებათა გარემოს მსგავსად მუშაობს. "
+"როდესაც სტანდარტული შეყვანა tty მოწყობილობასთანაა დაკავშირებული, იგი "
+"ბრძანებებს ინტერაქტიულად კითხულობს და ასრულებს. როდესაც არგუმენტად ფაილის "
+"სახელი გადაეცემა ან სტანდარტულ შეყვანად ფაილი გამოიყენება, იგი ამ "
+"ფაილიდან კითხულობს და ასრულებს *სკრიპტს*."
+
+#: ../../tutorial/interpreter.rst:51
+msgid ""
+"A second way of starting the interpreter is ``python -c command [arg] "
+"...``, which executes the statement(s) in *command*, analogous to the "
+"shell's :option:`-c` option.  Since Python statements often contain "
+"spaces or other characters that are special to the shell, it is usually "
+"advised to quote *command* in its entirety."
+msgstr ""
+"ინტერპრეტატორის გაშვების მეორე გზაა ``python -c command [arg] ...`` "
+"ბრძანება, რომელიც *command*-ში მოცემულ ინსტრუქციებს ასრულებს და "
+"ბრძანებათა გარემოს :option:`-c` პარამეტრის მსგავსად მუშაობს. ვინაიდან "
+"Python-ის ინსტრუქციები ხშირად შეიცავს გამოტოვებებს ან სხვა სიმბოლოებს, "
+"რომლებსაც ბრძანებათა გარემოში განსაკუთრებული მნიშვნელობა აქვს, "
+"სასურველია, *command* მთლიანად ბრჭყალებში მოაქციოთ."
+
+#: ../../tutorial/interpreter.rst:57
+msgid ""
+"Some Python modules are also useful as scripts.  These can be invoked "
+"using ``python -m module [arg] ...``, which executes the source file for "
+"*module* as if you had spelled out its full name on the command line."
+msgstr ""
+"Python-ის ზოგიერთი მოდული სკრიპტის სახითაც შეგიძლიათ გამოიყენოთ. მათი "
+"გაშვება შესაძლებელია ბრძანებით ``python -m module [arg] ...``, რომელიც "
+"*module*-ის საწყის ფაილს ისე ასრულებს, თითქოს ბრძანებათა სტრიქონში მისი "
+"სრული სახელი მიგეთითებინოთ."
+
+#: ../../tutorial/interpreter.rst:61
+msgid ""
+"When a script file is used, it is sometimes useful to be able to run the "
+"script and enter interactive mode afterwards.  This can be done by "
+"passing :option:`-i` before the script."
+msgstr ""
+"სკრიპტის გამოყენებისას ზოგჯერ მოსახერხებელია მისი შესრულების შემდეგ "
+"ინტერაქტიულ რეჟიმში გადასვლა. ამისთვის სკრიპტის სახელის წინ მიუთითეთ "
+":option:`-i` პარამეტრი."
+
+#: ../../tutorial/interpreter.rst:65
+msgid "All command line options are described in :ref:`using-on-general`."
+msgstr ""
+"ბრძანებათა სტრიქონის ყველა პარამეტრი :ref:`დოკუმენტაციის შესაბამის "
+"განყოფილებაში <using-on-general>` არის აღწერილი."
+
+#: ../../tutorial/interpreter.rst:71
+msgid "Argument Passing"
+msgstr "არგუმენტების გადაცემა"
+
+#: ../../tutorial/interpreter.rst:73
+msgid ""
+"When known to the interpreter, the script name and additional arguments "
+"thereafter are turned into a list of strings and assigned to the ``argv`` "
+"variable in the ``sys`` module.  You can access this list by executing "
+"``import sys``.  The length of the list is at least one; when no script "
+"and no arguments are given, ``sys.argv[0]`` is an empty string.  When the "
+"script name is given as ``'-'`` (meaning  standard input), "
+"``sys.argv[0]`` is set to ``'-'``.  When :option:`-c` *command* is used, "
+"``sys.argv[0]`` is set to ``'-c'``.  When :option:`-m` *module* is used, "
+"``sys.argv[0]``  is set to the full name of the located module.  Options "
+"found after  :option:`-c` *command* or :option:`-m` *module* are not "
+"consumed  by the Python interpreter's option processing but left in "
+"``sys.argv`` for  the command or module to handle."
+msgstr ""
+"თუ ინტერპრეტატორისთვის ცნობილია სკრიპტის სახელი და მის შემდეგ მითითებული "
+"დამატებითი არგუმენტები, ისინი გარდაიქმნება სტრიქონების სიად და მიენიჭება "
+"``sys`` მოდულის ``argv`` ცვლადს. ამ სიაზე წვდომა ``import sys`` "
+"ინსტრუქციის შესრულებით შეგიძლიათ. სია სულ მცირე ერთ ელემენტს შეიცავს. თუ "
+"არც სკრიპტია მითითებული და არც არგუმენტები, ``sys.argv[0]`` ცარიელი "
+"სტრიქონია. თუ სკრიპტის სახელად მითითებულია ``'-'`` (რაც სტანდარტულ "
+"შეყვანას ნიშნავს), ``sys.argv[0]``-ს ენიჭება ``'-'``. თუ გამოიყენება "
+":option:`-c` *command*, ``sys.argv[0]``-ს ენიჭება ``'-c'``. ხოლო "
+":option:`-m` *module*-ის გამოყენებისას ``sys.argv[0]``-ს ნაპოვნი მოდულის "
+"სრული სახელი ენიჭება. :option:`-c` *command*-ის ან :option:`-m` "
+"*module*-ის შემდეგ მითითებულ პარამეტრებს Python-ის ინტერპრეტატორი არ "
+"ამუშავებს. ისინი რჩება ``sys.argv``-ში და მათი დამუშავება შესაბამის "
+"ბრძანებას ან მოდულს ევალება."
+
+#: ../../tutorial/interpreter.rst:89
+msgid "Interactive Mode"
+msgstr "ინტერაქტიული რეჟიმი"
+
+#: ../../tutorial/interpreter.rst:91
+msgid ""
+"When commands are read from a tty, the interpreter is said to be in "
+"*interactive mode*.  In this mode it prompts for the next command with "
+"the *primary prompt*, usually three greater-than signs (``>>>``); for "
+"continuation lines it prompts with the *secondary prompt*, by default "
+"three dots (``...``). The interpreter prints a welcome message stating "
+"its version number and a copyright notice before printing the first "
+"prompt:"
+msgstr ""
+"როდესაც ინტერპრეტატორი ბრძანებებს tty მოწყობილობიდან კითხულობს, იგი "
+"*ინტერაქტიულ რეჟიმში* მუშაობს. ამ რეჟიმში მომდევნო ბრძანების შეყვანას "
+"*ძირითადი ნიშნულით*, ჩვეულებრივ სამი მეტობის ნიშნით (``>>>``), ითხოვს. "
+"გაგრძელების სტრიქონებისთვის გამოიყენება *დამატებითი ნიშნული*, რომელიც "
+"ნაგულისხმევად სამი წერტილისგან (``...``) შედგება. პირველი ნიშნულის "
+"გამოტანამდე ინტერპრეტატორი მისასალმებელ შეტყობინებას გამოიტანს, რომელშიც "
+"მითითებულია ვერსიის ნომერი და საავტორო უფლებების შესახებ ინფორმაცია:"
+
+#: ../../tutorial/interpreter.rst:98
+msgid ""
+"$ python3.15\nPython 3.15 (default, May 7 2025, 15:46:04)\n[GCC 10.2.0] on "
+"linux\nType \"help\", \"copyright\", \"credits\" or \"license\" for more "
+"information.\n>>>"
+msgstr ""
+"$ python3.15\nPython 3.15 (default, May 7 2025, 15:46:04)\n[GCC 10.2.0] on "
+"linux\nType \"help\", \"copyright\", \"credits\" or \"license\" for more "
+"information.\n>>>"
+
+#: ../../tutorial/interpreter.rst:108
+msgid ""
+"Continuation lines are needed when entering a multi-line construct. As an "
+"example, take a look at this :keyword:`if` statement::"
+msgstr ""
+"გაგრძელების სტრიქონები საჭიროა მრავალსტრიქონიანი კონსტრუქციის შეყვანისას. "
+"მაგალითად, განვიხილოთ შემდეგი :keyword:`if` ინსტრუქცია::"
+
+#: ../../tutorial/interpreter.rst:111
+msgid ""
+">>> the_world_is_flat = True\n>>> if the_world_is_flat:\n...     print(\"Be "
+"careful not to fall off!\")\n...\nBe careful not to fall off!"
+msgstr ""
+">>> the_world_is_flat = True\n>>> if the_world_is_flat:\n...     print(\"Be "
+"careful not to fall off!\")\n...\nBe careful not to fall off!"
+
+#: ../../tutorial/interpreter.rst:118
+msgid "For more on interactive mode, see :ref:`tut-interac`."
+msgstr ""
+"დამატებითი ინფორმაციისთვის გაეცანით :ref:`ინტერაქტიული რეჟიმის შესახებ "
+"განყოფილებას <tut-interac>`."
+
+#: ../../tutorial/interpreter.rst:124
+msgid "The Interpreter and Its Environment"
+msgstr "ინტერპრეტატორი და მისი გარემო"
+
+#: ../../tutorial/interpreter.rst:130
+msgid "Source Code Encoding"
+msgstr "საწყისი კოდის კოდირება"
+
+#: ../../tutorial/interpreter.rst:132
+msgid ""
+"By default, Python source files are treated as encoded in UTF-8.  In that "
+"encoding, characters of most languages in the world can be used "
+"simultaneously in string literals, identifiers and comments --- although "
+"the standard library only uses ASCII characters for identifiers, a "
+"convention that any portable code should follow.  To display all these "
+"characters properly, your editor must recognize that the file is UTF-8, "
+"and it must use a font that supports all the characters in the file."
+msgstr ""
+"ნაგულისხმევად, Python-ის საწყისი კოდის ფაილები UTF-8 კოდირებითაა "
+"წარმოდგენილი. ეს კოდირება საშუალებას გაძლევთ, მსოფლიოს ენების უმეტესობის "
+"სიმბოლოები ერთდროულად გამოიყენოთ სტრიქონულ ლიტერალებში, იდენტიფიკატორებსა "
+"და კომენტარებში. თუმცა სტანდარტული ბიბლიოთეკა იდენტიფიკატორებისთვის "
+"მხოლოდ ASCII სიმბოლოებს იყენებს. ამ წესს სხვადასხვა პლატფორმაზე "
+"გამოსაყენებელი ნებისმიერი კოდი უნდა იცავდეს. ყველა სიმბოლოს სწორად "
+"გამოსატანად რედაქტორმა უნდა ამოიცნოს ფაილის UTF-8 კოდირება და გამოიყენოს "
+"შრიფტი, რომელსაც ფაილში არსებული ყველა სიმბოლოს მხარდაჭერა აქვს."
+
+#: ../../tutorial/interpreter.rst:140
+msgid ""
+"To declare an encoding other than the default one, a special comment line "
+"should be added as the *first* line of the file.  The syntax is as "
+"follows::"
+msgstr ""
+"ნაგულისხმევისგან განსხვავებული კოდირების მისათითებლად ფაილის *პირველ* "
+"სტრიქონად სპეციალური კომენტარი უნდა დაამატოთ. სინტაქსი ასეთია::"
+
+#: ../../tutorial/interpreter.rst:143
+msgid "# -*- coding: encoding -*-"
+msgstr "# -*- coding: encoding -*-"
+
+#: ../../tutorial/interpreter.rst:145
+msgid "where *encoding* is one of the valid :mod:`codecs` supported by Python."
+msgstr ""
+"სადაც *encoding* Python-ის მიერ მხარდაჭერილი :mod:`codecs` მოდულის "
+"კოდირებებიდან ერთ-ერთია."
+
+#: ../../tutorial/interpreter.rst:147
+msgid ""
+"For example, to declare that Windows-1252 encoding is to be used, the "
+"first line of your source code file should be::"
+msgstr ""
+"მაგალითად, Windows-1252 კოდირების მისათითებლად საწყისი კოდის ფაილის "
+"პირველი სტრიქონი შემდეგნაირად უნდა გამოიყურებოდეს::"
+
+#: ../../tutorial/interpreter.rst:150
+msgid "# -*- coding: cp1252 -*-"
+msgstr "# -*- coding: cp1252 -*-"
+
+#: ../../tutorial/interpreter.rst:152
+msgid ""
+"One exception to the *first line* rule is when the source code starts "
+"with a :ref:`UNIX \"shebang\" line <tut-scripts>`.  In this case, the "
+"encoding declaration should be added as the second line of the file.  For "
+"example::"
+msgstr ""
+"კოდირების *პირველ სტრიქონში* მითითების წესიდან გამონაკლისია შემთხვევა, "
+"როდესაც საწყისი კოდი :ref:`UNIX-ის „shebang“ სტრიქონით <tut-scripts>` "
+"იწყება. ამ შემთხვევაში კოდირება ფაილის მეორე სტრიქონში უნდა მიუთითოთ. "
+"მაგალითად::"
+
+#: ../../tutorial/interpreter.rst:156
+msgid "#!/usr/bin/env python3\n# -*- coding: cp1252 -*-"
+msgstr "#!/usr/bin/env python3\n# -*- coding: cp1252 -*-"
+
+#: ../../tutorial/interpreter.rst:160
+msgid "Footnotes"
+msgstr "სქოლიოები"
+
+#: ../../tutorial/interpreter.rst:161
+msgid ""
+"On Unix, the Python 3.x interpreter is by default not installed with the "
+"executable named ``python``, so that it does not conflict with a "
+"simultaneously installed Python 2.x executable."
+msgstr ""
+"Unix-ზე Python 3.x-ის ინტერპრეტატორის შესრულებად ფაილს ნაგულისხმევად "
+"``python`` არ ეწოდება, რათა თავიდან იქნეს აცილებული სახელის დამთხვევა "
+"იმავე სისტემაზე დაყენებული Python 2.x-ის შესრულებად ფაილთან."
