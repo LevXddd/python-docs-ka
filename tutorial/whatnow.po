@@ -125,7 +125,7 @@ msgstr ""
 "https://code.activestate.com/recipes/langs/python/: Python Cookbook კოდის "
 "მაგალითების, შედარებით დიდი მოდულებისა და სასარგებლო სკრიპტების ვრცელი "
 "კრებულია. განსაკუთრებით გამორჩეული ნამუშევრები თავმოყრილია ამავე "
-"სახელწოდების წიგნში — Python Cookbook (O'Reilly & Associates, ISBN "
+"სახელწოდების წიგნში – Python Cookbook (O'Reilly & Associates, ISBN "
 "0-596-00797-3)."
 
 #: ../../tutorial/whatnow.rst:49
